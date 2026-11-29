@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T03:04:04.760Z",
+  "generatedAt": "2026-11-29T20:34:35.313Z",
   "game": "pl3",
   "modelVariant": "joint",
-  "sourceUpdatedThrough": "2026-11-28 · 第26318期",
-  "dataSha256": "4d9b151a98a3c23a971157d32a4b2bb087fb8730df862650ed3df70ca6519901",
+  "sourceUpdatedThrough": "2026-11-29 · 第26319期",
+  "dataSha256": "9a16df65949bf4a5c7fbb681e873060e61bf5dde025429fe5f8f908a67d8f770",
   "formulaVersion": "PL3-POSITION-POOLS-JOINT-OBJECTIVE-V2",
   "trainingMode": "one-year-in-sample-joint-objective-selection",
   "candidateFormulaCount": 64,
@@ -321,12 +321,12 @@
     "5": {
       "poolSize": 5,
       "recommendation": {
-        "targetIssue": "26319",
-        "basedOnIssue": "26318",
-        "basedOnDate": "2026-11-28",
-        "hundredsPool": "02569",
-        "tensPool": "12348",
-        "unitsPool": "23589"
+        "targetIssue": "26320",
+        "basedOnIssue": "26319",
+        "basedOnDate": "2026-11-29",
+        "hundredsPool": "14569",
+        "tensPool": "01237",
+        "unitsPool": "15789"
       },
       "methods": {
         "hundreds": {
@@ -908,11 +908,11 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 26,
-            "rate": 0.36619718309859156,
+            "count": 72,
+            "hits": 27,
+            "rate": 0.375,
             "maxMiss": 6,
-            "currentMiss": 1,
+            "currentMiss": 0,
             "targetMet": false
           }
         },
@@ -926,11 +926,11 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
+            "count": 72,
             "hits": 27,
-            "rate": 0.38028169014084506,
+            "rate": 0.375,
             "maxMiss": 6,
-            "currentMiss": 5,
+            "currentMiss": 6,
             "targetMet": false
           }
         },
@@ -944,9 +944,9 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 39,
-            "rate": 0.5492957746478874,
+            "count": 72,
+            "hits": 40,
+            "rate": 0.5555555555555556,
             "maxMiss": 4,
             "currentMiss": 0,
             "targetMet": false
@@ -954,11 +954,11 @@
         },
         "all": {
           "overall": {
-            "count": 422,
+            "count": 423,
             "hits": 186,
-            "rate": 0.44075829383886256,
+            "rate": 0.4397163120567376,
             "maxMiss": 17,
-            "currentMiss": 8,
+            "currentMiss": 9,
             "targetMet": false
           },
           "training": {
@@ -970,51 +970,51 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
+            "count": 72,
             "hits": 8,
-            "rate": 0.11267605633802817,
+            "rate": 0.1111111111111111,
             "maxMiss": 17,
-            "currentMiss": 8,
+            "currentMiss": 9,
             "targetMet": false
           }
         },
         "joint": {
-          "count": 422,
+          "count": 423,
           "positionHits": {
-            "hundreds": 284,
+            "hundreds": 285,
             "tens": 297,
-            "units": 320
+            "units": 321
           },
           "positionRates": {
-            "hundreds": 0.6729857819905213,
-            "tens": 0.7037914691943128,
-            "units": 0.7582938388625592
+            "hundreds": 0.6737588652482269,
+            "tens": 0.7021276595744681,
+            "units": 0.7588652482269503
           },
           "allThreeHits": 186,
-          "allThreeRate": 0.44075829383886256,
-          "exactlyTwoHits": 127,
-          "exactlyTwoRate": 0.3009478672985782,
-          "mismatchRate": 0.3009478672985782,
+          "allThreeRate": 0.4397163120567376,
+          "exactlyTwoHits": 128,
+          "exactlyTwoRate": 0.30260047281323876,
+          "mismatchRate": 0.30260047281323876,
           "exactlyOneHits": 89,
-          "exactlyOneRate": 0.2109004739336493,
+          "exactlyOneRate": 0.21040189125295508,
           "zeroHits": 20,
-          "zeroHitRate": 0.04739336492890995,
+          "zeroHitRate": 0.04728132387706856,
           "aloneDragHits": {
             "hundreds": 51,
-            "tens": 40,
+            "tens": 41,
             "units": 36
           },
           "aloneDragRates": {
-            "hundreds": 0.12085308056872038,
-            "tens": 0.0947867298578199,
-            "units": 0.08530805687203792
+            "hundreds": 0.12056737588652482,
+            "tens": 0.09692671394799054,
+            "units": 0.0851063829787234
           },
-          "singlePositionDragRate": 0.3009478672985782,
+          "singlePositionDragRate": 0.30260047281323876,
           "longestAllHit": 9,
           "maxAllMiss": 17,
-          "currentAllMiss": 8,
-          "syncEfficiency": 1.2271935908379572,
-          "score": 0.4408767772511848
+          "currentAllMiss": 9,
+          "syncEfficiency": 1.2248624960872871,
+          "score": 0.44018912529550824
         },
         "jointTraining": {
           "count": 351,
@@ -1055,54 +1055,54 @@
           "score": 0.49401709401709404
         },
         "jointForward": {
-          "count": 71,
+          "count": 72,
           "positionHits": {
-            "hundreds": 26,
+            "hundreds": 27,
             "tens": 27,
-            "units": 39
+            "units": 40
           },
           "positionRates": {
-            "hundreds": 0.36619718309859156,
-            "tens": 0.38028169014084506,
-            "units": 0.5492957746478874
+            "hundreds": 0.375,
+            "tens": 0.375,
+            "units": 0.5555555555555556
           },
           "allThreeHits": 8,
-          "allThreeRate": 0.11267605633802817,
-          "exactlyTwoHits": 19,
-          "exactlyTwoRate": 0.2676056338028169,
-          "mismatchRate": 0.2676056338028169,
+          "allThreeRate": 0.1111111111111111,
+          "exactlyTwoHits": 20,
+          "exactlyTwoRate": 0.2777777777777778,
+          "mismatchRate": 0.2777777777777778,
           "exactlyOneHits": 30,
-          "exactlyOneRate": 0.4225352112676056,
+          "exactlyOneRate": 0.4166666666666667,
           "zeroHits": 14,
-          "zeroHitRate": 0.19718309859154928,
+          "zeroHitRate": 0.19444444444444445,
           "aloneDragHits": {
             "hundreds": 11,
-            "tens": 4,
+            "tens": 5,
             "units": 4
           },
           "aloneDragRates": {
-            "hundreds": 0.15492957746478872,
-            "tens": 0.056338028169014086,
-            "units": 0.056338028169014086
+            "hundreds": 0.1527777777777778,
+            "tens": 0.06944444444444445,
+            "units": 0.05555555555555555
           },
-          "singlePositionDragRate": 0.2676056338028169,
+          "singlePositionDragRate": 0.2777777777777778,
           "longestAllHit": 1,
           "maxAllMiss": 17,
-          "currentAllMiss": 8,
-          "syncEfficiency": 1.4730075242895755,
-          "score": 0.17816901408450708
+          "currentAllMiss": 9,
+          "syncEfficiency": 1.422222222222222,
+          "score": 0.17777777777777778
         },
         "windows": {
           "30": {
             "count": 30,
             "positionHits": {
-              "hundreds": 11,
-              "tens": 11,
+              "hundreds": 12,
+              "tens": 10,
               "units": 15
             },
             "positionRates": {
-              "hundreds": 0.36666666666666664,
-              "tens": 0.36666666666666664,
+              "hundreds": 0.4,
+              "tens": 0.3333333333333333,
               "units": 0.5
             },
             "allThreeHits": 4,
@@ -1115,135 +1115,135 @@
             "zeroHits": 8,
             "zeroHitRate": 0.26666666666666666,
             "aloneDragHits": {
-              "hundreds": 5,
-              "tens": 1,
+              "hundreds": 4,
+              "tens": 2,
               "units": 1
             },
             "aloneDragRates": {
-              "hundreds": 0.16666666666666666,
-              "tens": 0.03333333333333333,
+              "hundreds": 0.13333333333333333,
+              "tens": 0.06666666666666667,
               "units": 0.03333333333333333
             },
             "singlePositionDragRate": 0.23333333333333334,
             "longestAllHit": 1,
-            "maxAllMiss": 8,
-            "currentAllMiss": 8,
-            "syncEfficiency": 1.9834710743801656,
+            "maxAllMiss": 9,
+            "currentAllMiss": 9,
+            "syncEfficiency": 2,
             "score": 0.18500000000000003
           },
           "100": {
             "count": 100,
             "positionHits": {
-              "hundreds": 49,
+              "hundreds": 50,
               "tens": 52,
               "units": 62
             },
             "positionRates": {
-              "hundreds": 0.49,
+              "hundreds": 0.5,
               "tens": 0.52,
               "units": 0.62
             },
             "allThreeHits": 27,
             "allThreeRate": 0.27,
-            "exactlyTwoHits": 23,
-            "exactlyTwoRate": 0.23,
-            "mismatchRate": 0.23,
-            "exactlyOneHits": 36,
-            "exactlyOneRate": 0.36,
+            "exactlyTwoHits": 24,
+            "exactlyTwoRate": 0.24,
+            "mismatchRate": 0.24,
+            "exactlyOneHits": 35,
+            "exactlyOneRate": 0.35,
             "zeroHits": 14,
             "zeroHitRate": 0.14,
             "aloneDragHits": {
               "hundreds": 12,
-              "tens": 5,
+              "tens": 6,
               "units": 6
             },
             "aloneDragRates": {
               "hundreds": 0.12,
-              "tens": 0.05,
+              "tens": 0.06,
               "units": 0.06
             },
-            "singlePositionDragRate": 0.23,
+            "singlePositionDragRate": 0.24,
             "longestAllHit": 7,
             "maxAllMiss": 17,
-            "currentAllMiss": 8,
-            "syncEfficiency": 1.7091203727148427,
-            "score": 0.30000000000000004
+            "currentAllMiss": 9,
+            "syncEfficiency": 1.6749379652605458,
+            "score": 0.30050000000000004
           },
           "300": {
             "count": 300,
             "positionHits": {
               "hundreds": 199,
-              "tens": 200,
+              "tens": 199,
               "units": 221
             },
             "positionRates": {
               "hundreds": 0.6633333333333333,
-              "tens": 0.6666666666666666,
+              "tens": 0.6633333333333333,
               "units": 0.7366666666666667
             },
-            "allThreeHits": 129,
-            "allThreeRate": 0.43,
-            "exactlyTwoHits": 79,
-            "exactlyTwoRate": 0.2633333333333333,
-            "mismatchRate": 0.2633333333333333,
+            "allThreeHits": 128,
+            "allThreeRate": 0.4266666666666667,
+            "exactlyTwoHits": 80,
+            "exactlyTwoRate": 0.26666666666666666,
+            "mismatchRate": 0.26666666666666666,
             "exactlyOneHits": 75,
             "exactlyOneRate": 0.25,
             "zeroHits": 17,
             "zeroHitRate": 0.056666666666666664,
             "aloneDragHits": {
               "hundreds": 30,
-              "tens": 25,
+              "tens": 26,
               "units": 24
             },
             "aloneDragRates": {
               "hundreds": 0.1,
-              "tens": 0.08333333333333333,
+              "tens": 0.08666666666666667,
               "units": 0.08
             },
-            "singlePositionDragRate": 0.2633333333333333,
+            "singlePositionDragRate": 0.26666666666666666,
             "longestAllHit": 9,
             "maxAllMiss": 17,
-            "currentAllMiss": 8,
-            "syncEfficiency": 1.3199481570749676,
-            "score": 0.43000000000000005
+            "currentAllMiss": 9,
+            "syncEfficiency": 1.316297488259872,
+            "score": 0.4276666666666667
           },
           "500": {
-            "count": 422,
+            "count": 423,
             "positionHits": {
-              "hundreds": 284,
+              "hundreds": 285,
               "tens": 297,
-              "units": 320
+              "units": 321
             },
             "positionRates": {
-              "hundreds": 0.6729857819905213,
-              "tens": 0.7037914691943128,
-              "units": 0.7582938388625592
+              "hundreds": 0.6737588652482269,
+              "tens": 0.7021276595744681,
+              "units": 0.7588652482269503
             },
             "allThreeHits": 186,
-            "allThreeRate": 0.44075829383886256,
-            "exactlyTwoHits": 127,
-            "exactlyTwoRate": 0.3009478672985782,
-            "mismatchRate": 0.3009478672985782,
+            "allThreeRate": 0.4397163120567376,
+            "exactlyTwoHits": 128,
+            "exactlyTwoRate": 0.30260047281323876,
+            "mismatchRate": 0.30260047281323876,
             "exactlyOneHits": 89,
-            "exactlyOneRate": 0.2109004739336493,
+            "exactlyOneRate": 0.21040189125295508,
             "zeroHits": 20,
-            "zeroHitRate": 0.04739336492890995,
+            "zeroHitRate": 0.04728132387706856,
             "aloneDragHits": {
               "hundreds": 51,
-              "tens": 40,
+              "tens": 41,
               "units": 36
             },
             "aloneDragRates": {
-              "hundreds": 0.12085308056872038,
-              "tens": 0.0947867298578199,
-              "units": 0.08530805687203792
+              "hundreds": 0.12056737588652482,
+              "tens": 0.09692671394799054,
+              "units": 0.0851063829787234
             },
-            "singlePositionDragRate": 0.3009478672985782,
+            "singlePositionDragRate": 0.30260047281323876,
             "longestAllHit": 9,
             "maxAllMiss": 17,
-            "currentAllMiss": 8,
-            "syncEfficiency": 1.2271935908379572,
-            "score": 0.4408767772511848
+            "currentAllMiss": 9,
+            "syncEfficiency": 1.2248624960872871,
+            "score": 0.44018912529550824
           }
         }
       }
@@ -1251,12 +1251,12 @@
     "6": {
       "poolSize": 6,
       "recommendation": {
-        "targetIssue": "26319",
-        "basedOnIssue": "26318",
-        "basedOnDate": "2026-11-28",
-        "hundredsPool": "235689",
-        "tensPool": "123689",
-        "unitsPool": "234589"
+        "targetIssue": "26320",
+        "basedOnIssue": "26319",
+        "basedOnDate": "2026-11-29",
+        "hundredsPool": "145679",
+        "tensPool": "045679",
+        "unitsPool": "125789"
       },
       "methods": {
         "hundreds": {
@@ -1838,9 +1838,9 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 43,
-            "rate": 0.6056338028169014,
+            "count": 72,
+            "hits": 44,
+            "rate": 0.6111111111111112,
             "maxMiss": 6,
             "currentMiss": 0,
             "targetMet": false
@@ -1856,11 +1856,11 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
+            "count": 72,
             "hits": 39,
-            "rate": 0.5492957746478874,
-            "maxMiss": 5,
-            "currentMiss": 5,
+            "rate": 0.5416666666666666,
+            "maxMiss": 6,
+            "currentMiss": 6,
             "targetMet": false
           }
         },
@@ -1874,9 +1874,9 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 39,
-            "rate": 0.5492957746478874,
+            "count": 72,
+            "hits": 40,
+            "rate": 0.5555555555555556,
             "maxMiss": 4,
             "currentMiss": 0,
             "targetMet": false
@@ -1884,11 +1884,11 @@
         },
         "all": {
           "overall": {
-            "count": 422,
+            "count": 423,
             "hits": 230,
-            "rate": 0.5450236966824644,
+            "rate": 0.5437352245862884,
             "maxMiss": 16,
-            "currentMiss": 5,
+            "currentMiss": 6,
             "targetMet": false
           },
           "training": {
@@ -1900,51 +1900,51 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
+            "count": 72,
             "hits": 11,
-            "rate": 0.15492957746478872,
+            "rate": 0.1527777777777778,
             "maxMiss": 16,
-            "currentMiss": 5,
+            "currentMiss": 6,
             "targetMet": false
           }
         },
         "joint": {
-          "count": 422,
+          "count": 423,
           "positionHits": {
-            "hundreds": 328,
+            "hundreds": 329,
             "tens": 330,
-            "units": 340
+            "units": 341
           },
           "positionRates": {
-            "hundreds": 0.7772511848341233,
-            "tens": 0.7819905213270142,
-            "units": 0.8056872037914692
+            "hundreds": 0.7777777777777778,
+            "tens": 0.7801418439716312,
+            "units": 0.806146572104019
           },
           "allThreeHits": 230,
-          "allThreeRate": 0.5450236966824644,
-          "exactlyTwoHits": 126,
-          "exactlyTwoRate": 0.2985781990521327,
-          "mismatchRate": 0.2985781990521327,
+          "allThreeRate": 0.5437352245862884,
+          "exactlyTwoHits": 127,
+          "exactlyTwoRate": 0.30023640661938533,
+          "mismatchRate": 0.30023640661938533,
           "exactlyOneHits": 56,
-          "exactlyOneRate": 0.13270142180094788,
+          "exactlyOneRate": 0.13238770685579196,
           "zeroHits": 10,
-          "zeroHitRate": 0.023696682464454975,
+          "zeroHitRate": 0.02364066193853428,
           "aloneDragHits": {
             "hundreds": 46,
-            "tens": 42,
+            "tens": 43,
             "units": 38
           },
           "aloneDragRates": {
-            "hundreds": 0.10900473933649289,
-            "tens": 0.0995260663507109,
-            "units": 0.09004739336492891
+            "hundreds": 0.10874704491725769,
+            "tens": 0.1016548463356974,
+            "units": 0.08983451536643026
           },
-          "singlePositionDragRate": 0.2985781990521327,
+          "singlePositionDragRate": 0.30023640661938533,
           "longestAllHit": 11,
           "maxAllMiss": 16,
-          "currentAllMiss": 5,
-          "syncEfficiency": 1.1129766097126212,
-          "score": 0.5213270142180096
+          "currentAllMiss": 6,
+          "syncEfficiency": 1.111589290474921,
+          "score": 0.5204491725768322
         },
         "jointTraining": {
           "count": 351,
@@ -1985,54 +1985,54 @@
           "score": 0.5797720797720797
         },
         "jointForward": {
-          "count": 71,
+          "count": 72,
           "positionHits": {
-            "hundreds": 43,
+            "hundreds": 44,
             "tens": 39,
-            "units": 39
+            "units": 40
           },
           "positionRates": {
-            "hundreds": 0.6056338028169014,
-            "tens": 0.5492957746478874,
-            "units": 0.5492957746478874
+            "hundreds": 0.6111111111111112,
+            "tens": 0.5416666666666666,
+            "units": 0.5555555555555556
           },
           "allThreeHits": 11,
-          "allThreeRate": 0.15492957746478872,
-          "exactlyTwoHits": 33,
-          "exactlyTwoRate": 0.4647887323943662,
-          "mismatchRate": 0.4647887323943662,
+          "allThreeRate": 0.1527777777777778,
+          "exactlyTwoHits": 34,
+          "exactlyTwoRate": 0.4722222222222222,
+          "mismatchRate": 0.4722222222222222,
           "exactlyOneHits": 22,
-          "exactlyOneRate": 0.30985915492957744,
+          "exactlyOneRate": 0.3055555555555556,
           "zeroHits": 5,
-          "zeroHitRate": 0.07042253521126761,
+          "zeroHitRate": 0.06944444444444445,
           "aloneDragHits": {
             "hundreds": 12,
-            "tens": 10,
+            "tens": 11,
             "units": 11
           },
           "aloneDragRates": {
-            "hundreds": 0.16901408450704225,
-            "tens": 0.14084507042253522,
-            "units": 0.15492957746478872
+            "hundreds": 0.16666666666666666,
+            "tens": 0.1527777777777778,
+            "units": 0.1527777777777778
           },
-          "singlePositionDragRate": 0.4647887323943662,
+          "singlePositionDragRate": 0.4722222222222222,
           "longestAllHit": 2,
           "maxAllMiss": 16,
-          "currentAllMiss": 5,
-          "syncEfficiency": 0.84783572618993,
-          "score": 0.23239436619718312
+          "currentAllMiss": 6,
+          "syncEfficiency": 0.8307692307692307,
+          "score": 0.23125000000000007
         },
         "windows": {
           "30": {
             "count": 30,
             "positionHits": {
-              "hundreds": 19,
-              "tens": 16,
+              "hundreds": 20,
+              "tens": 15,
               "units": 18
             },
             "positionRates": {
-              "hundreds": 0.6333333333333333,
-              "tens": 0.5333333333333333,
+              "hundreds": 0.6666666666666666,
+              "tens": 0.5,
               "units": 0.6
             },
             "allThreeHits": 5,
@@ -2045,135 +2045,135 @@
             "zeroHits": 2,
             "zeroHitRate": 0.06666666666666667,
             "aloneDragHits": {
-              "hundreds": 5,
-              "tens": 5,
+              "hundreds": 4,
+              "tens": 6,
               "units": 5
             },
             "aloneDragRates": {
-              "hundreds": 0.16666666666666666,
-              "tens": 0.16666666666666666,
+              "hundreds": 0.13333333333333333,
+              "tens": 0.2,
               "units": 0.16666666666666666
             },
             "singlePositionDragRate": 0.5,
             "longestAllHit": 2,
-            "maxAllMiss": 8,
-            "currentAllMiss": 5,
-            "syncEfficiency": 0.8223684210526316,
-            "score": 0.24333333333333337
+            "maxAllMiss": 7,
+            "currentAllMiss": 6,
+            "syncEfficiency": 0.8333333333333334,
+            "score": 0.24333333333333332
           },
           "100": {
             "count": 100,
             "positionHits": {
               "hundreds": 69,
-              "tens": 64,
+              "tens": 63,
               "units": 66
             },
             "positionRates": {
               "hundreds": 0.69,
-              "tens": 0.64,
+              "tens": 0.63,
               "units": 0.66
             },
-            "allThreeHits": 35,
-            "allThreeRate": 0.35,
-            "exactlyTwoHits": 35,
-            "exactlyTwoRate": 0.35,
-            "mismatchRate": 0.35,
+            "allThreeHits": 34,
+            "allThreeRate": 0.34,
+            "exactlyTwoHits": 36,
+            "exactlyTwoRate": 0.36,
+            "mismatchRate": 0.36,
             "exactlyOneHits": 24,
             "exactlyOneRate": 0.24,
             "zeroHits": 6,
             "zeroHitRate": 0.06,
             "aloneDragHits": {
               "hundreds": 12,
-              "tens": 12,
+              "tens": 13,
               "units": 11
             },
             "aloneDragRates": {
               "hundreds": 0.12,
-              "tens": 0.12,
+              "tens": 0.13,
               "units": 0.11
             },
-            "singlePositionDragRate": 0.35,
+            "singlePositionDragRate": 0.36,
             "longestAllHit": 11,
             "maxAllMiss": 16,
-            "currentAllMiss": 5,
-            "syncEfficiency": 1.2008673693456302,
-            "score": 0.374
+            "currentAllMiss": 6,
+            "syncEfficiency": 1.1850736488417648,
+            "score": 0.367
           },
           "300": {
             "count": 300,
             "positionHits": {
               "hundreds": 231,
-              "tens": 233,
+              "tens": 232,
               "units": 237
             },
             "positionRates": {
               "hundreds": 0.77,
-              "tens": 0.7766666666666666,
+              "tens": 0.7733333333333333,
               "units": 0.79
             },
-            "allThreeHits": 160,
-            "allThreeRate": 0.5333333333333333,
-            "exactlyTwoHits": 88,
-            "exactlyTwoRate": 0.29333333333333333,
-            "mismatchRate": 0.29333333333333333,
+            "allThreeHits": 159,
+            "allThreeRate": 0.53,
+            "exactlyTwoHits": 89,
+            "exactlyTwoRate": 0.2966666666666667,
+            "mismatchRate": 0.2966666666666667,
             "exactlyOneHits": 45,
             "exactlyOneRate": 0.15,
             "zeroHits": 7,
             "zeroHitRate": 0.023333333333333334,
             "aloneDragHits": {
               "hundreds": 30,
-              "tens": 28,
+              "tens": 29,
               "units": 30
             },
             "aloneDragRates": {
               "hundreds": 0.1,
-              "tens": 0.09333333333333334,
+              "tens": 0.09666666666666666,
               "units": 0.1
             },
-            "singlePositionDragRate": 0.29333333333333333,
+            "singlePositionDragRate": 0.2966666666666667,
             "longestAllHit": 11,
             "maxAllMiss": 16,
-            "currentAllMiss": 5,
-            "syncEfficiency": 1.1288760134308022,
-            "score": 0.5123333333333333
+            "currentAllMiss": 6,
+            "syncEfficiency": 1.1266559717018032,
+            "score": 0.5100000000000001
           },
           "500": {
-            "count": 422,
+            "count": 423,
             "positionHits": {
-              "hundreds": 328,
+              "hundreds": 329,
               "tens": 330,
-              "units": 340
+              "units": 341
             },
             "positionRates": {
-              "hundreds": 0.7772511848341233,
-              "tens": 0.7819905213270142,
-              "units": 0.8056872037914692
+              "hundreds": 0.7777777777777778,
+              "tens": 0.7801418439716312,
+              "units": 0.806146572104019
             },
             "allThreeHits": 230,
-            "allThreeRate": 0.5450236966824644,
-            "exactlyTwoHits": 126,
-            "exactlyTwoRate": 0.2985781990521327,
-            "mismatchRate": 0.2985781990521327,
+            "allThreeRate": 0.5437352245862884,
+            "exactlyTwoHits": 127,
+            "exactlyTwoRate": 0.30023640661938533,
+            "mismatchRate": 0.30023640661938533,
             "exactlyOneHits": 56,
-            "exactlyOneRate": 0.13270142180094788,
+            "exactlyOneRate": 0.13238770685579196,
             "zeroHits": 10,
-            "zeroHitRate": 0.023696682464454975,
+            "zeroHitRate": 0.02364066193853428,
             "aloneDragHits": {
               "hundreds": 46,
-              "tens": 42,
+              "tens": 43,
               "units": 38
             },
             "aloneDragRates": {
-              "hundreds": 0.10900473933649289,
-              "tens": 0.0995260663507109,
-              "units": 0.09004739336492891
+              "hundreds": 0.10874704491725769,
+              "tens": 0.1016548463356974,
+              "units": 0.08983451536643026
             },
-            "singlePositionDragRate": 0.2985781990521327,
+            "singlePositionDragRate": 0.30023640661938533,
             "longestAllHit": 11,
             "maxAllMiss": 16,
-            "currentAllMiss": 5,
-            "syncEfficiency": 1.1129766097126212,
-            "score": 0.5213270142180096
+            "currentAllMiss": 6,
+            "syncEfficiency": 1.111589290474921,
+            "score": 0.5204491725768322
           }
         }
       }
@@ -2181,12 +2181,12 @@
     "7": {
       "poolSize": 7,
       "recommendation": {
-        "targetIssue": "26319",
-        "basedOnIssue": "26318",
-        "basedOnDate": "2026-11-28",
-        "hundredsPool": "1235689",
-        "tensPool": "0356789",
-        "unitsPool": "0235789"
+        "targetIssue": "26320",
+        "basedOnIssue": "26319",
+        "basedOnDate": "2026-11-29",
+        "hundredsPool": "1345679",
+        "tensPool": "2345689",
+        "unitsPool": "1456789"
       },
       "methods": {
         "hundreds": {
@@ -2768,9 +2768,9 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 44,
-            "rate": 0.6197183098591549,
+            "count": 72,
+            "hits": 45,
+            "rate": 0.625,
             "maxMiss": 5,
             "currentMiss": 0,
             "targetMet": false
@@ -2786,11 +2786,11 @@
             "targetMet": true
           },
           "forward": {
-            "count": 71,
-            "hits": 47,
-            "rate": 0.6619718309859155,
+            "count": 72,
+            "hits": 48,
+            "rate": 0.6666666666666666,
             "maxMiss": 4,
-            "currentMiss": 4,
+            "currentMiss": 0,
             "targetMet": false
           }
         },
@@ -2804,9 +2804,9 @@
             "targetMet": true
           },
           "forward": {
-            "count": 71,
-            "hits": 54,
-            "rate": 0.7605633802816901,
+            "count": 72,
+            "hits": 55,
+            "rate": 0.7638888888888888,
             "maxMiss": 4,
             "currentMiss": 0,
             "targetMet": false
@@ -2814,11 +2814,11 @@
         },
         "all": {
           "overall": {
-            "count": 422,
-            "hits": 284,
-            "rate": 0.6729857819905213,
+            "count": 423,
+            "hits": 285,
+            "rate": 0.6737588652482269,
             "maxMiss": 13,
-            "currentMiss": 5,
+            "currentMiss": 0,
             "targetMet": false
           },
           "training": {
@@ -2830,51 +2830,51 @@
             "targetMet": false
           },
           "forward": {
-            "count": 71,
-            "hits": 22,
-            "rate": 0.30985915492957744,
+            "count": 72,
+            "hits": 23,
+            "rate": 0.3194444444444444,
             "maxMiss": 13,
-            "currentMiss": 5,
+            "currentMiss": 0,
             "targetMet": false
           }
         },
         "joint": {
-          "count": 422,
+          "count": 423,
           "positionHits": {
-            "hundreds": 357,
-            "tens": 360,
-            "units": 370
+            "hundreds": 358,
+            "tens": 361,
+            "units": 371
           },
           "positionRates": {
-            "hundreds": 0.8459715639810427,
-            "tens": 0.8530805687203792,
-            "units": 0.8767772511848341
+            "hundreds": 0.8463356973995272,
+            "tens": 0.8534278959810875,
+            "units": 0.8770685579196218
           },
-          "allThreeHits": 284,
-          "allThreeRate": 0.6729857819905213,
+          "allThreeHits": 285,
+          "allThreeRate": 0.6737588652482269,
           "exactlyTwoHits": 102,
-          "exactlyTwoRate": 0.24170616113744076,
-          "mismatchRate": 0.24170616113744076,
+          "exactlyTwoRate": 0.24113475177304963,
+          "mismatchRate": 0.24113475177304963,
           "exactlyOneHits": 31,
-          "exactlyOneRate": 0.07345971563981042,
+          "exactlyOneRate": 0.07328605200945626,
           "zeroHits": 5,
-          "zeroHitRate": 0.011848341232227487,
+          "zeroHitRate": 0.01182033096926714,
           "aloneDragHits": {
             "hundreds": 43,
             "tens": 34,
             "units": 25
           },
           "aloneDragRates": {
-            "hundreds": 0.1018957345971564,
-            "tens": 0.08056872037914692,
-            "units": 0.05924170616113744
+            "hundreds": 0.1016548463356974,
+            "tens": 0.08037825059101655,
+            "units": 0.0591016548463357
           },
-          "singlePositionDragRate": 0.24170616113744076,
+          "singlePositionDragRate": 0.24113475177304963,
           "longestAllHit": 12,
           "maxAllMiss": 13,
-          "currentAllMiss": 5,
-          "syncEfficiency": 1.0635815647580353,
-          "score": 0.6156398104265404
+          "currentAllMiss": 0,
+          "syncEfficiency": 1.0635586806163717,
+          "score": 0.616193853427896
         },
         "jointTraining": {
           "count": 351,
@@ -2915,42 +2915,42 @@
           "score": 0.6690883190883191
         },
         "jointForward": {
-          "count": 71,
+          "count": 72,
           "positionHits": {
-            "hundreds": 44,
-            "tens": 47,
-            "units": 54
+            "hundreds": 45,
+            "tens": 48,
+            "units": 55
           },
           "positionRates": {
-            "hundreds": 0.6197183098591549,
-            "tens": 0.6619718309859155,
-            "units": 0.7605633802816901
+            "hundreds": 0.625,
+            "tens": 0.6666666666666666,
+            "units": 0.7638888888888888
           },
-          "allThreeHits": 22,
-          "allThreeRate": 0.30985915492957744,
+          "allThreeHits": 23,
+          "allThreeRate": 0.3194444444444444,
           "exactlyTwoHits": 33,
-          "exactlyTwoRate": 0.4647887323943662,
-          "mismatchRate": 0.4647887323943662,
+          "exactlyTwoRate": 0.4583333333333333,
+          "mismatchRate": 0.4583333333333333,
           "exactlyOneHits": 13,
-          "exactlyOneRate": 0.18309859154929578,
+          "exactlyOneRate": 0.18055555555555555,
           "zeroHits": 3,
-          "zeroHitRate": 0.04225352112676056,
+          "zeroHitRate": 0.041666666666666664,
           "aloneDragHits": {
             "hundreds": 14,
             "tens": 12,
             "units": 7
           },
           "aloneDragRates": {
-            "hundreds": 0.19718309859154928,
-            "tens": 0.16901408450704225,
-            "units": 0.09859154929577464
+            "hundreds": 0.19444444444444445,
+            "tens": 0.16666666666666666,
+            "units": 0.09722222222222222
           },
-          "singlePositionDragRate": 0.4647887323943662,
+          "singlePositionDragRate": 0.4583333333333333,
           "longestAllHit": 4,
           "maxAllMiss": 13,
-          "currentAllMiss": 5,
-          "syncEfficiency": 0.9931048069345942,
-          "score": 0.3514084507042254
+          "currentAllMiss": 0,
+          "syncEfficiency": 1.0036363636363637,
+          "score": 0.35833333333333334
         },
         "windows": {
           "30": {
@@ -2985,9 +2985,9 @@
               "units": 0.16666666666666666
             },
             "singlePositionDragRate": 0.4666666666666667,
-            "longestAllHit": 3,
+            "longestAllHit": 2,
             "maxAllMiss": 6,
-            "currentAllMiss": 5,
+            "currentAllMiss": 0,
             "syncEfficiency": 1.0150375939849625,
             "score": 0.3416666666666667
           },
@@ -3025,7 +3025,7 @@
             "singlePositionDragRate": 0.34,
             "longestAllHit": 12,
             "maxAllMiss": 13,
-            "currentAllMiss": 5,
+            "currentAllMiss": 0,
             "syncEfficiency": 1.1149825783972127,
             "score": 0.47400000000000003
           },
@@ -3063,47 +3063,47 @@
             "singlePositionDragRate": 0.26666666666666666,
             "longestAllHit": 12,
             "maxAllMiss": 13,
-            "currentAllMiss": 5,
+            "currentAllMiss": 0,
             "syncEfficiency": 1.0537751222161866,
             "score": 0.5973333333333333
           },
           "500": {
-            "count": 422,
+            "count": 423,
             "positionHits": {
-              "hundreds": 357,
-              "tens": 360,
-              "units": 370
+              "hundreds": 358,
+              "tens": 361,
+              "units": 371
             },
             "positionRates": {
-              "hundreds": 0.8459715639810427,
-              "tens": 0.8530805687203792,
-              "units": 0.8767772511848341
+              "hundreds": 0.8463356973995272,
+              "tens": 0.8534278959810875,
+              "units": 0.8770685579196218
             },
-            "allThreeHits": 284,
-            "allThreeRate": 0.6729857819905213,
+            "allThreeHits": 285,
+            "allThreeRate": 0.6737588652482269,
             "exactlyTwoHits": 102,
-            "exactlyTwoRate": 0.24170616113744076,
-            "mismatchRate": 0.24170616113744076,
+            "exactlyTwoRate": 0.24113475177304963,
+            "mismatchRate": 0.24113475177304963,
             "exactlyOneHits": 31,
-            "exactlyOneRate": 0.07345971563981042,
+            "exactlyOneRate": 0.07328605200945626,
             "zeroHits": 5,
-            "zeroHitRate": 0.011848341232227487,
+            "zeroHitRate": 0.01182033096926714,
             "aloneDragHits": {
               "hundreds": 43,
               "tens": 34,
               "units": 25
             },
             "aloneDragRates": {
-              "hundreds": 0.1018957345971564,
-              "tens": 0.08056872037914692,
-              "units": 0.05924170616113744
+              "hundreds": 0.1016548463356974,
+              "tens": 0.08037825059101655,
+              "units": 0.0591016548463357
             },
-            "singlePositionDragRate": 0.24170616113744076,
+            "singlePositionDragRate": 0.24113475177304963,
             "longestAllHit": 12,
             "maxAllMiss": 13,
-            "currentAllMiss": 5,
-            "syncEfficiency": 1.0635815647580353,
-            "score": 0.6156398104265404
+            "currentAllMiss": 0,
+            "syncEfficiency": 1.0635586806163717,
+            "score": 0.616193853427896
           }
         }
       }
